@@ -224,6 +224,13 @@
       "img": "up-mwakwkfh",
       "pos": "top",
       "fit": "whole"
+    },
+    {
+      "n": "Mamo",
+      "r": "Partnership manager ",
+      "img": "up-mwavykym",
+      "pos": "top",
+      "fit": "fill"
     }
   ],
   "faq": [
@@ -253,7 +260,7 @@
     }
   ],
   "profile": {
-    "name": "Demonic Angel",
+    "name": "Lunatic",
     "user": "nomind0",
     "id": "1530048224130240694",
     "status": "online",
