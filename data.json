@@ -266,7 +266,20 @@
     "Active members and staff",
     "No hate, harassment or NSFW"
   ],
-  "uploads": [],
+  "uploads": [
+    {
+      "k": "up-mx1x5swg",
+      "u": "assets/up-mx1x5swg.jpg"
+    },
+    {
+      "k": "up-mx1x6369",
+      "u": "assets/up-mx1x6369.jpg"
+    },
+    {
+      "k": "up-mx1x6f32",
+      "u": "assets/up-mx1x6f32.jpg"
+    }
+  ],
   "rules": [
     {
       "t": "Be kind and respectful",
@@ -296,10 +309,10 @@
   "spotlight": {
     "show": "yes",
     "label": "Member spotlight",
-    "name": "Featured member",
+    "name": "Amy_Vamp",
     "user": "",
-    "note": "Staff pick someone who made the server better. Edit this in the admin panel.",
-    "img": "red-horns"
+    "note": "Best work Did in a week, made a bit also",
+    "img": "up-mx1x6f32"
   },
   "music": {
     "name": "",
