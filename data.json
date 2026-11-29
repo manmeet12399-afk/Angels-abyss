@@ -181,7 +181,9 @@
     "red-horns",
     "manga-eyes"
   ],
-  "servers": [],
+  "servers": [
+    "https://discord.gg/EKe8Gr2nF"
+  ],
   "videos": [],
   "staff": [
     {
@@ -245,7 +247,14 @@
     "avatar": "red-horns",
     "banner": "red-wings"
   },
-  "partners": [],
+  "partners": [
+    {
+      "invite": "https://discord.gg/EKe8Gr2nF",
+      "name": "",
+      "note": "A realm where mystery meets serenity. Here every voice matters every story is valued and every journey is celebrated",
+      "img": ""
+    }
+  ],
   "partnerReq": [
     "Friendly, welcoming community",
     "Active members and staff",
